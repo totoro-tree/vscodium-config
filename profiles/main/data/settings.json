@@ -1,0 +1,38 @@
+{
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "workbench.iconTheme": "catppuccin-mocha",
+    "editor.cursorBlinking": "smooth",
+    "files.autoSave": "onWindowChange",
+    "security.workspace.trust.enabled": false,
+    "git.enableSmartCommit": true,
+    "git.confirmSync": false,
+    "git.autofetch": true,
+    "gitlab.duoCodeSuggestions.enabled": false,
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmDelete": false,
+    "platformio-ide.showEditorTitleButton": false,
+    "clangd.arguments": [
+        "--query-driver=/home/mino/.platformio/packages/toolchain-xtensa-esp-elf/bin/*",
+        "--background-index"
+    ],
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.executorMap": {
+        "cpp": "cd $dir && g++ -std=c++20 -Wall -Wextra $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt"
+    },
+    "launch": {
+        "version": "0.2.0",
+        "configurations": [
+            {
+                "name": "Debug Current C++ File",
+                "type": "lldb",
+                "request": "launch",
+                "program": "${fileDirname}/${fileBasenameNoExtension}",
+                "args": [],
+                "cwd": "${fileDirname}",
+                "preLaunchTask": "C++ Build Current File"
+            }
+        ]
+    },
+    "redhat.telemetry.enabled": true
+}

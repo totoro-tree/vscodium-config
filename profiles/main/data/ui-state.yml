@@ -1,0 +1,201 @@
+FanaticPythoner.better-todo-tree: '{"importedLegacyNamespaceVersion":225}'
+geequlim.godot-tools: '{"previousVersion":"2.7.1"}'
+ms-dotnettools.vscode-dotnet-runtime: '{"installed":[]}'
+neophack.git-graph-rs: '{"lastKnownGitPath":"git"}'
+vadimcn.vscode-lldb: '{"lastLaunchedVersion":"1.12.3"}'
+workbench.activity.pinnedViewlets2: '[{"id":"workbench.view.explorer","pinned":true,"visible":false,"order":0},{"id":"workbench.view.search","pinned":true,"visible":false,"order":1},{"id":"workbench.view.scm","pinned":true,"visible":false,"order":2},{"id":"workbench.view.remote","pinned":true,"visible":false,"order":4},{"id":"workbench.view.extensions","pinned":true,"visible":false,"order":4},{"id":"workbench.view.extension.test","pinned":true,"visible":false,"order":6},{"id":"workbench.view.extension.references-view","pinned":true,"visible":false,"order":7},{"id":"workbench.view.extension.catppuccinPaletteSidebar-view","pinned":true,"visible":false,"order":12},{"id":"workbench.view.extension.godotTools","pinned":false,"visible":false,"order":10},{"id":"workbench.view.extension.todo-tree-container","pinned":true,"visible":false,"order":9},{"id":"workbench.view.voiceTranscriptsContainer","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.gitlab-duo","pinned":true,"visible":false,"order":10},{"id":"workbench.view.extension.gitlab-agent-platform","pinned":false,"visible":false,"order":12},{"id":"workbench.view.extension.cmake-view","pinned":true,"visible":false,"order":14},{"id":"workbench.view.extension.platformio","pinned":true,"visible":false,"order":13}]'
+workbench.activity.placeholderViewlets: "[{\"id\":\"workbench.view.explorer\",\
+  \"themeIcon\":{\"id\":\"explorer-view-icon\"},\"name\":\"Explorer\",\"isBuilt\
+  in\":true,\"views\":[{},{},{\"when\":\"config.gitlab.duoAgentPlatform.enabled
+  && gitlab.featureFlags.duo_agentic_chat && !gitlab:duoAgentPlatformNewUI ||
+  config.gitlab.duoAgentPlatform.enabled && gitlab.featureFlags.duo_workflow &&
+  !gitlab:duoAgentPlatformNewUI\"},{\"when\":\"config.gitlab.duoChat.enabled &&
+  gitlab:chatAvailable && gitlab:chatAvailableForProject &&
+  gitlab:isRemoteEnvironment || config.gitlab.duoChat.enabled &&
+  gitlab:chatAvailable && gitlab:chatAvailableForProject &&
+  !gitlab.featureFlags.languageServerWebviews\"},{\"when\":\"config.gitlab.duoA\
+  gentPlatform.enabled && gitlab.featureFlags.duo_agentic_chat ||
+  config.gitlab.duoAgentPlatform.enabled &&
+  gitlab.featureFlags.duo_workflow\"},{},{},{\"when\":\"config.gitlab.duoAgentP\
+  latform.enabled && gitlab.featureFlags.duo_agentic_chat &&
+  gitlab:duoAgentPlatformNewUI || config.gitlab.duoAgentPlatform.enabled &&
+  gitlab.featureFlags.duo_workflow &&
+  gitlab:duoAgentPlatformNewUI\"},{\"when\":\"config.gitlab.duoChat.enabled &&
+  gitlab.featureFlags.languageServerWebviews && gitlab:chatAvailable &&
+  gitlab:chatAvailableForProject &&
+  !gitlab:isRemoteEnvironment\"},{\"when\":\"config.gitlab.duoChat.enabled &&
+  gitlab:chatAvailable && gitlab:chatAvailableForProject &&
+  !config.gitlab.duoAgentPlatform.enabled || config.gitlab.duoChat.enabled &&
+  gitlab:chatAvailable && gitlab:chatAvailableForProject &&
+  !gitlab.featureFlags.duo_agentic_chat &&
+  !gitlab.featureFlags.duo_workflow\"},{},{\"when\":\"gitlab.featureFlags.remot\
+  eSecurityScans &&
+  !gitlab:noAccount\"},{\"when\":\"gitlab:validState\"},{\"when\":\"npm:showScr\
+  iptExplorer\"},{\"when\":\"clangd.typeHierarchyVisible\"},{\"when\":\"clangd.\
+  memoryUsage.hasData\"},{\"when\":\"clangd.ast.hasData\"}]},{\"id\":\"workbenc\
+  h.view.search\",\"themeIcon\":{\"id\":\"search-view-icon\"},\"name\":\"Search\
+  \",\"isBuiltin\":true,\"views\":[{}]},{\"id\":\"workbench.view.scm\",\"themeI\
+  con\":{\"id\":\"source-control-view-icon\"},\"name\":\"Source
+  Control\",\"isBuiltin\":true,\"views\":[{\"when\":\"scm.providerCount &&
+  scm.providerCount != '0'\"},{},{\"when\":\"scm.historyProviderCount &&
+  scm.historyProviderCount !=
+  '0'\"}]},{\"id\":\"workbench.view.remote\",\"themeIcon\":{\"id\":\"remote-exp\
+  lorer-view-icon\"},\"name\":\"Remote
+  Explorer\",\"isBuiltin\":true,\"views\":[]},{\"id\":\"workbench.view.extensio\
+  ns\",\"themeIcon\":{\"id\":\"extensions-view-icon\"},\"name\":\"Extensions\",\
+  \"isBuiltin\":true,\"views\":[{\"when\":\"defaultExtensionViews &&
+  extensionsGalleryStatus == 'accessDenied' || defaultExtensionViews &&
+  extensionsGalleryStatus == 'requiresSignIn' || searchMarketplaceExtensions &&
+  extensionsGalleryStatus == 'accessDenied' || searchMarketplaceExtensions &&
+  extensionsGalleryStatus ==
+  'requiresSignIn'\"},{\"when\":\"defaultExtensionViews\"},{\"when\":\"searchEx\
+  tensionUpdates ||
+  searchOutdatedExtensions\"},{\"when\":\"recommendedExtensions &&
+  workbenchState != 'empty'\"},{\"when\":\"defaultExtensionViews && hasGallery
+  && !hasInstalledExtensions\"},{\"when\":\"searchExtensionUpdates ||
+  searchRecentlyUpdatedExtensions\"},{\"when\":\"recommendedExtensions\"},{\"wh\
+  en\":\"defaultExtensionViews && hasGallery &&
+  !config.extensions.showRecommendationsOnlyOnDemand &&
+  !sortByUpdateDate\"},{\"when\":\"defaultExtensionViews &&
+  hasInstalledExtensions\"},{\"when\":\"defaultExtensionViews &&
+  hasInstalledMcpServers && !chatSetupDisabledInWorkspace && !chatSetupHidden &&
+  !config.chat.disableAIFeatures\"},{\"when\":\"defaultExtensionViews &&
+  hasInstalledExtensions\"},{\"when\":\"defaultExtensionViews &&
+  hasInstalledAgentPlugins && !chatSetupDisabledInWorkspace &&
+  !chatSetupHidden\"},{\"when\":\"hasGallery &&
+  searchMarketplaceExtensions\"},{\"when\":\"installedExtensions ||
+  searchInstalledExtensions\"},{\"when\":\"searchEnabledExtensions\"},{\"when\":\
+  \"searchDisabledExtensions\"},{\"when\":\"searchBuiltInExtensions\"},{\"when\
+  \":\"searchWorkspaceUnsupportedExtensions\"},{\"when\":\"builtInExtensions\"}\
+  ,{\"when\":\"builtInExtensions\"},{\"when\":\"builtInExtensions\"},{\"when\":\
+  \"searchUnsupportedWorkspaceExtensions\"},{\"when\":\"searchUnsupportedWorksp\
+  aceExtensions\"},{\"when\":\"searchUnsupportedWorkspaceExtensions &&
+  virtualWorkspace\"},{\"when\":\"searchUnsupportedWorkspaceExtensions &&
+  virtualWorkspace\"},{\"when\":\"searchDeprecatedExtensions\"},{\"when\":\"sea\
+  rchRestartRequiredExtensions\"},{\"when\":\"searchAgentPlugins &&
+  !chatSetupDisabledInWorkspace &&
+  !chatSetupHidden\"},{\"when\":\"searchMcpServers &&
+  !chatSetupDisabledInWorkspace && !chatSetupHidden &&
+  !config.chat.disableAIFeatures\"}]},{\"id\":\"workbench.view.extension.test\",\
+  \"themeIcon\":{\"id\":\"test-view-icon\"},\"name\":\"Testing\",\"isBuiltin\":\
+  true,\"views\":[{\"when\":\"testing.providerCount >
+  0\"},{\"when\":\"testing.isTestCoverageOpen\"}]},{\"id\":\"workbench.view.ext\
+  ension.references-view\",\"themeIcon\":{\"id\":\"references\"},\"name\":\"Ref\
+  erences\",\"isBuiltin\":false,\"views\":[{\"when\":\"reference-list.isActive\
+  \"}]},{\"id\":\"workbench.view.extension.catppuccinPaletteSidebar-view\",\"ic\
+  onUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/lilyoliveira.catppucci\
+  n-palette-picker-1.0.1-universal/media/icon.png\",\"scheme\":\"file\"},\"name\
+  \":\"Catppuccin Palette
+  Picker\",\"isBuiltin\":false,\"views\":[{}]},{\"id\":\"workbench.view.extensi\
+  on.godotTools\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/ge\
+  equlim.godot-tools-2.7.1-universal/resources/godot_icon.svg\",\"scheme\":\"fi\
+  le\"},\"name\":\"Godot
+  Tools\",\"isBuiltin\":false,\"views\":[{}]},{\"id\":\"workbench.view.extensio\
+  n.todo-tree-container\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_P\
+  ATH%%/fanaticpythoner.better-todo-tree-1.3.4-linux-x64/resources/better-todo-\
+  tree-container.svg\",\"scheme\":\"file\"},\"name\":\"TODOs\",\"isBuiltin\":fa\
+  lse,\"views\":[{\"when\":\"!better-todo-tree-is-empty\"}]},{\"id\":\"workbenc\
+  h.view.voiceTranscriptsContainer\",\"themeIcon\":{\"id\":\"voice-transcripts-\
+  view-icon\"},\"name\":\"Voice
+  Transcripts\",\"isBuiltin\":true,\"views\":[{\"when\":\"voiceTranscripts.show\
+  View\"}]},{\"id\":\"workbench.view.extension.gitlab-duo\",\"name\":\"GitLab
+  Duo
+  Chat\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.gitlab-agent-p\
+  latform\",\"name\":\"GitLab Duo Agent
+  Platform\",\"isBuiltin\":false},{\"id\":\"workbench.view.extension.cmake-view\
+  \",\"themeIcon\":{\"id\":\"cmake-tools-cmake-view-2\"},\"name\":\"CMake\",\"i\
+  sBuiltin\":false,\"views\":[{\"when\":\"cmake:isInitializing &&
+  !cmake:enableFullFeatureSet\"},{\"when\":\"cmake:enableFullFeatureSet\"},{\"w\
+  hen\":\"cmake:enableFullFeatureSet\"},{\"when\":\"cmake:enableFullFeatureSet\
+  \"},{\"when\":\"cmake:enableFullFeatureSet\"}]},{\"id\":\"workbench.view.exte\
+  nsion.platformio\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%\
+  /lordimmaculate.platformio-ide-3.3.4-codium-universal/assets/icons/platformio\
+  -activity-icon.svg\",\"scheme\":\"file\"},\"name\":\"PlatformIO\",\"isBuiltin\
+  \":false,\"views\":[{\"when\":\"pioCoreReady\"},{}]}]"
+workbench.activityBar.location: default
+workbench.auxiliaryBar.empty: "false"
+workbench.auxiliaryBar.lastNonMaximizedSize: "300"
+workbench.auxiliarybar.pinnedPanels: '[{"id":"workbench.panel.chat","pinned":true,"visible":false,"order":1},{"id":"workbench.view.debug","pinned":true,"visible":false,"order":3},{"id":"workbench.view.extension.gitlab-agent-platform","pinned":true,"visible":false,"order":101},{"id":"workbench.view.extension.gitlab-duo","pinned":true,"visible":false,"order":102}]'
+workbench.auxiliarybar.placeholderPanels: "[{\"id\":\"workbench.panel.chat\",\"\
+  themeIcon\":{\"id\":\"chat-view-icon\"},\"name\":\"Chat\",\"isBuiltin\":true,\
+  \"views\":[{\"when\":\"chatExtensionInvalid && !chatAccountPolicyGateActive ||
+  chatPanelParticipantRegistered && !chatAccountPolicyGateActive ||
+  !chatAccountPolicyGateActive && !chatSetupDisabledInWorkspace &&
+  !chatSetupHidden &&
+  !config.chat.disableAIFeatures\"},{\"when\":\"managedSettingsUpdateRequired\"\
+  }]},{\"id\":\"workbench.view.debug\",\"themeIcon\":{\"id\":\"run-view-icon\"},\
+  \"name\":\"Run and Debug\",\"isBuiltin\":true,\"views\":[{\"when\":\"debugUx
+  == 'simple'\"},{\"when\":\"debugUx == 'default'\"},{},{},{\"when\":\"debugUx
+  == 'default'\"},{\"when\":\"debugUx ==
+  'default'\"},{\"when\":\"loadedScriptsSupported && debugUx ==
+  'default'\"},{\"when\":\"breakpointsExist || hasDebugged || debugUx ==
+  'default'\"},{\"when\":\"debugType == 'pwa-chrome' || debugType ==
+  'pwa-editor-browser' || debugType ==
+  'pwa-msedge'\"},{\"when\":\"jsDebugHasExcludedCallers && debugType ==
+  'node-terminal' || jsDebugHasExcludedCallers && debugType == 'pwa-chrome' ||
+  jsDebugHasExcludedCallers && debugType == 'pwa-editor-browser' ||
+  jsDebugHasExcludedCallers && debugType == 'pwa-extensionHost' ||
+  jsDebugHasExcludedCallers && debugType == 'pwa-msedge' ||
+  jsDebugHasExcludedCallers && debugType ==
+  'pwa-node'\"},{\"when\":\"jsDebugNetworkAvailable\"},{},{},{\"when\":\"debugT\
+  ype == 'lldb'\"},{\"when\":\"debugType ==
+  'lldb'\"},{},{},{},{}]},{\"id\":\"workbench.view.extension.gitlab-agent-platf\
+  orm\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/gitlab.gitla\
+  b-workflow-7.11.1-universal/assets/icons/gitlab-agent-platform.svg\",\"scheme\
+  \":\"file\"},\"name\":\"GitLab
+  Duo\",\"isBuiltin\":false,\"views\":[{\"when\":\"config.gitlab.duoAgentPlatfo\
+  rm.enabled && gitlab.featureFlags.duo_agentic_chat &&
+  !gitlab:duoAgentPlatformNewUI || config.gitlab.duoAgentPlatform.enabled &&
+  gitlab.featureFlags.duo_workflow &&
+  !gitlab:duoAgentPlatformNewUI\"},{\"when\":\"config.gitlab.duoAgentPlatform.e\
+  nabled && gitlab.featureFlags.duo_agentic_chat && gitlab:duoAgentPlatformNewUI
+  || config.gitlab.duoAgentPlatform.enabled && gitlab.featureFlags.duo_workflow
+  &&
+  gitlab:duoAgentPlatformNewUI\"}]},{\"id\":\"workbench.view.extension.gitlab-d\
+  uo\",\"iconUrl\":{\"$mid\":1,\"path\":\"%%EXTENSION_DATA_PATH%%/gitlab.gitlab\
+  -workflow-7.11.1-universal/assets/icons/gitlab-duo-chat-enabled.svg\",\"scheme\
+  \":\"file\"},\"name\":\"GitLab Duo Non-Agentic
+  Chat\",\"isBuiltin\":false,\"views\":[{\"when\":\"config.gitlab.duoChat.enabl\
+  ed && gitlab:chatAvailable && gitlab:chatAvailableForProject &&
+  gitlab:isRemoteEnvironment || config.gitlab.duoChat.enabled &&
+  gitlab:chatAvailable && gitlab:chatAvailableForProject &&
+  !gitlab.featureFlags.languageServerWebviews\"},{\"when\":\"config.gitlab.duoC\
+  hat.enabled && gitlab.featureFlags.languageServerWebviews &&
+  gitlab:chatAvailable && gitlab:chatAvailableForProject &&
+  !gitlab:isRemoteEnvironment\"}]}]"
+workbench.auxiliaryBar.size: "353"
+workbench.editor.languageDetectionOpenedLanguages.global: '[["shellscript",true],["python",true],["go",true],["rust",true],["html",true],["snippets",true],["xml",true],["dockerfile",true],["makefile",true],["cpp",true],["plaintext",true],["yaml",true]]'
+workbench.explorer.views.state.hidden: '[{"id":"outline","isHidden":false},{"id":"timeline","isHidden":false},{"id":"workbench.explorer.openEditorsView","isHidden":true},{"id":"workbench.explorer.emptyView","isHidden":false},{"id":"workbench.explorer.fileView","isHidden":false},{"id":"npm","isHidden":true},{"id":"clangd.typeHierarchyView","isHidden":false},{"id":"clangd.memoryUsage","isHidden":false},{"id":"clangd.ast","isHidden":false},{"id":"gcode.views.navTree","isHidden":false},{"id":"gcode.views.stats","isHidden":false},{"id":"gl.webview.agentic-tabs","isHidden":false},{"id":"gl.chatView","isHidden":false},{"id":"gitlabDuo","isHidden":false},{"id":"gl.webview.root.duoAgentPlatform","isHidden":false},{"id":"gl.webview.duo-chat-v2","isHidden":false},{"id":"gitlabNonAgenticChat","isHidden":false},{"id":"issuesAndMrs","isHidden":false},{"id":"remoteSecurityScanning","isHidden":false},{"id":"currentBranchInfo","isHidden":false}]'
+workbench.newDefaultThemeNotification: "true"
+workbench.panel.alignment: center
+workbench.panel.lastNonMaximizedHeight: "300"
+workbench.panel.lastNonMaximizedWidth: "300"
+workbench.panel.markers.hidden: '[{"id":"workbench.panel.markers.view","isHidden":false}]'
+workbench.panel.output.hidden: '[{"id":"workbench.panel.output","isHidden":false}]'
+workbench.panel.pinnedPanels: '[{"id":"workbench.panel.markers","pinned":true,"visible":false,"order":0},{"id":"workbench.panel.output","pinned":true,"visible":false,"order":1},{"id":"workbench.panel.repl","pinned":true,"visible":false,"order":2},{"id":"terminal","pinned":true,"visible":false,"order":3},{"id":"workbench.panel.testResults","pinned":true,"visible":false,"order":3},{"id":"~remote.forwardedPortsContainer","pinned":true,"visible":false,"order":5},{"id":"refactorPreview","pinned":true,"visible":false}]'
+workbench.panel.placeholderPanels: '[{"id":"workbench.panel.markers","themeIcon":{"id":"markers-view-icon"},"name":"Problems","isBuiltin":true,"views":[]},{"id":"workbench.panel.output","themeIcon":{"id":"output-view-icon"},"name":"Output","isBuiltin":true,"views":[{}]},{"id":"workbench.panel.repl","themeIcon":{"id":"debug-console-view-icon"},"name":"Debug
+  Console","isBuiltin":true,"views":[{"when":"debuggersAvailable"}]},{"id":"terminal","themeIcon":{"id":"terminal-view-icon"},"name":"Terminal","isBuiltin":true,"views":[]},{"id":"workbench.panel.testResults","themeIcon":{"id":"test-results-icon"},"name":"Test
+  Results","isBuiltin":true,"views":[{"when":"testing.hasAnyResults"}]},{"id":"~remote.forwardedPortsContainer","themeIcon":{"id":"ports-view-icon"},"name":"Ports","isBuiltin":true,"views":[]},{"id":"refactorPreview","themeIcon":{"id":"refactor-preview-view-icon"},"name":"Refactor
+  Preview","isBuiltin":true,"views":[{"when":"refactorPreview.enabled"}]}]'
+workbench.panel.repl.hidden: '[{"id":"workbench.panel.repl.view","isHidden":false}]'
+workbench.panel.size: "313"
+workbench.scm.views.state.hidden: '[{"id":"workbench.scm.repositories","isHidden":true},{"id":"workbench.scm","isHidden":false},{"id":"workbench.scm.history","isHidden":false}]'
+workbench.sideBar.size: "250"
+workbench.view.debug.state.hidden: '[{"id":"workbench.debug.welcome","isHidden":false,"order":0},{"id":"workbench.debug.variablesView","isHidden":true,"order":1},{"id":"workbench.debug.watchExpressionsView","isHidden":false,"order":4},{"id":"workbench.debug.callStackView","isHidden":true,"order":5},{"id":"workbench.debug.loadedScriptsView","isHidden":false,"order":6},{"id":"workbench.debug.breakPointsView","isHidden":true,"order":7},{"id":"jsBrowserBreakpoints","isHidden":false,"order":8},{"id":"jsExcludedCallers","isHidden":false,"order":9},{"id":"jsDebugNetworkTree","isHidden":false,"order":10},{"id":"godotTools.activeSceneTree","isHidden":true,"order":11},{"id":"godotTools.nodeInspector","isHidden":true,"order":12},{"id":"lldb.loadedModules","isHidden":true,"order":13},{"id":"lldb.excludedCallers","isHidden":true,"order":14},{"id":"workbench.panel.markers.view","isHidden":false,"order":2},{"id":"platformio-debug.peripherals","isHidden":false,"order":15},{"id":"platformio-debug.registers","isHidden":false,"order":16},{"id":"platformio-debug.memory","isHidden":false,"order":17},{"id":"platformio-debug.disassembly","isHidden":false,"order":18},{"id":"terminal","isHidden":false,"order":3}]'
+workbench.view.extension.catppuccinPaletteSidebar-view.state.hidden: '[{"id":"catppuccinPaletteSidebar","isHidden":false}]'
+workbench.view.extension.cmake-view.state.hidden: '[{"id":"cmake.initializing","isHidden":false},{"id":"cmake.projectStatus","isHidden":false},{"id":"cmake.outline","isHidden":false},{"id":"cmake.pinnedCommands","isHidden":false},{"id":"cmake.bookmarks","isHidden":false}]'
+workbench.view.extension.gcode.state.hidden: '[{"id":"gcode.views.navTree","isHidden":false},{"id":"gcode.views.stats","isHidden":false}]'
+workbench.view.extension.gitlab-agent-platform.state.hidden:
+  '[{"id":"gl.webview.agentic-tabs","isHidden":false},{"id":"gl.webview.root.duoAgentPlatform","isHidden":false}]'
+workbench.view.extension.gitlab-duo.state.hidden: '[{"id":"gl.chatView","isHidden":false},{"id":"gl.webview.duo-chat-v2","isHidden":false}]'
+workbench.view.extension.gitlab-workflow.state.hidden: '[{"id":"issuesAndMrs","isHidden":false},{"id":"remoteSecurityScanning","isHidden":false},{"id":"currentBranchInfo","isHidden":false},{"id":"gitlabDuo","isHidden":false},{"id":"gitlabNonAgenticChat","isHidden":false}]'
+workbench.view.extension.godotTools.state.hidden: '[{"id":"godotTools.scenePreview","isHidden":false}]'
+workbench.view.extension.platformio.state.hidden: '[{"id":"platformio-ide.projectTasks","isHidden":false},{"id":"platformio-ide.quickAccess","isHidden":false}]'
+workbench.view.extension.test.state.hidden: '[{"id":"workbench.view.testing","isHidden":false},{"id":"workbench.view.testCoverage","isHidden":false}]'
+workbench.view.extension.todo-tree-container.state.hidden: '[{"id":"todo-tree-view","isHidden":false}]'
+workbench.view.extensions.state.hidden: '[{"id":"workbench.views.extensions.marketplaceAccess","isHidden":false},{"id":"workbench.views.extensions.installed","isHidden":false},{"id":"workbench.views.extensions.searchOutdated","isHidden":false},{"id":"workbench.views.extensions.workspaceRecommendations","isHidden":false},{"id":"workbench.views.extensions.popular","isHidden":false},{"id":"workbench.views.extensions.searchRecentlyUpdated","isHidden":false},{"id":"workbench.views.extensions.otherRecommendations","isHidden":false},{"id":"extensions.recommendedList","isHidden":false},{"id":"workbench.views.extensions.enabled","isHidden":true},{"id":"workbench.views.mcp.installed","isHidden":false},{"id":"workbench.views.mcp.default.marketplace","isHidden":false},{"id":"workbench.views.mcp.default.welcomeView","isHidden":false},{"id":"workbench.views.extensions.disabled","isHidden":true},{"id":"workbench.views.agentPlugins.installed","isHidden":false},{"id":"workbench.views.agentPlugins.default.marketplace","isHidden":true},{"id":"workbench.views.extensions.marketplace","isHidden":false},{"id":"workbench.views.extensions.searchInstalled","isHidden":false},{"id":"workbench.views.extensions.searchEnabled","isHidden":false},{"id":"workbench.views.extensions.searchDisabled","isHidden":false},{"id":"workbench.views.extensions.searchBuiltin","isHidden":false},{"id":"workbench.views.extensions.searchWorkspaceUnsupported","isHidden":false},{"id":"workbench.views.extensions.builtinFeatureExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinThemeExtensions","isHidden":false},{"id":"workbench.views.extensions.builtinProgrammingLanguageExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.untrustedPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualUnsupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.virtualPartiallySupportedExtensions","isHidden":false},{"id":"workbench.views.extensions.deprecatedExtensions","isHidden":false},{"id":"workbench.views.extensions.restartRequired","isHidden":false},{"id":"workbench.views.agentPlugins.marketplace","isHidden":false},{"id":"workbench.views.mcp.marketplace","isHidden":false},{"id":"workbench.views.mcp.welcomeView","isHidden":false}]'
+workbench.view.search.state.hidden: '[{"id":"workbench.view.search","isHidden":false}]'
+workbench.views.extensions.installed.size: "22"
+workbench.welcomePage.hiddenCategories: '["GitLab.gitlab-workflow#placeholder","zovo.zovo-gcode-viewer#gcodeViewer.start","Beginner","Setup"]'
+workbench.welcomePage.walkthroughMetadata: '[["GitLab.gitlab-workflow#placeholder",{"firstSeen":1789769219691,"stepIDs":["authenticate-with-gitlab","accept-duo-code-suggestion","generate-duo-code-suggestion","ask-duo-chat-a-question","duo-tutorial","review-assigned-issues","create-merge-request"],"manaullyOpened":false}],["zovo.zovo-gcode-viewer#gcodeViewer.start",{"firstSeen":1795122916358,"stepIDs":["open","layers","cnc","settings","zovo-related"],"manaullyOpened":false}],["LordImmaculate.platformio-ide#platformio-ide.welcome",{"firstSeen":1797546821439,"stepIDs":["platformio-core","platformio.ini","platformio-home","explore-more-resources","ready-to-start"],"manaullyOpened":false}]]'
+zokugun.cron-tasks: '{"version":"0.2.1"}'

@@ -1,0 +1,38 @@
+{
+	"C++ Boilerplate": {
+		"prefix": "cpp",
+		"body": [
+			"#include <iostream>",
+			"",
+			"using namespace std;",
+			"",
+			"int main() {",
+			"\t$0",
+			"\treturn 0;",
+			"}"
+		],
+		"description": "Insert standard C++ main template"
+	},
+	"Qt6 UIC Scaffolding": {
+		"prefix": "ui",
+		"body": [
+			"#include <QApplication>",
+			"#include <QMainWindow>",
+			"#include \"ui_${1:design}.h\"",
+			"",
+			"int main(int argc, char *argv[]) {",
+			"\tQApplication app(argc, argv);",
+			"",
+			"\t${2:QMainWindow} window;",
+			"\tUi::${3:MainWindow} ui;",
+			"\tui.setupUi(&window);",
+			"",
+			"\t$0",
+			"",
+			"\twindow.show();",
+			"\treturn app.exec();",
+			"}"
+		],
+		"description": "Zero-boilerplate Qt6 uic scaffolding"
+	}
+}

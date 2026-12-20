@@ -1,0 +1,48 @@
+disabled: []
+enabled:
+  - id: alfish.godot-files
+    uuid: 60d25647-71b1-417a-8005-6b22941c0895
+  - id: Catppuccin.catppuccin-vsc
+    uuid: 69264e4d-cd3b-468a-8f2b-e69673c7d864
+  - id: Catppuccin.catppuccin-vsc-icons
+    uuid: 625b9abd-dfac-405b-bf34-e65f46e2f22f
+  - id: connorslade.note-utils
+    uuid: 58501cbd-5bff-4248-848b-d05c6393ff79
+  - id: EddieDover.gdscript-formatter-linter
+    uuid: 2b400fe1-375e-45f8-8b5d-92d7f27efccf
+  - id: FanaticPythoner.better-todo-tree
+    uuid: 19c58f78-5ab3-45d0-8a95-51bc14a8cc42
+  - id: formulahendry.code-runner
+    uuid: a6a0c5b2-d078-4bf5-a9ee-4e37054414b3
+  - id: geequlim.godot-tools
+    uuid: bbcbb8de-2baf-455f-a458-d5a6f084cebb
+  - id: LilyOliveira.catppuccin-palette-picker
+    uuid: 4103a307-93b6-4dd0-b131-3fb02457482f
+  - id: llvm-vs-code-extensions.vscode-clangd
+    uuid: 103154cb-b81d-4e1b-8281-c5f4fa563d37
+  - id: LordImmaculate.platformio-ide
+    uuid: 11881143-eb7b-42d0-9cc8-5c2deca8d200
+  - id: moonxorsun.gdscript-syntax-highlight-only
+    uuid: a841cf5a-43ed-48bb-ad47-66f9a313f39d
+  - id: ms-dotnettools.vscode-dotnet-runtime
+    uuid: 1aab81a1-b3d9-4aef-976b-577d5d90fe3f
+  - id: ms-vscode.cmake-tools
+    uuid: 7c889349-8749-43d4-8b5e-08939936d7f4
+  - id: muhammad-sammy.csharp
+    uuid: 57b4ceec-c35a-4a96-ab38-23c6338df406
+  - id: neikeq.godot-csharp-vscode
+    uuid: c72f4c51-2c77-4592-ba2d-365e9c474014
+  - id: neophack.git-graph-rs
+    uuid: c941f97c-c19a-42be-a283-94f712209cb6
+  - id: numlia-vs.git-keizu
+    uuid: 5e6cafa9-bae8-4d11-90de-97ef18fd2ff9
+  - id: redhat.vscode-xml
+    uuid: 6703768d-d42f-474e-9f6e-5f288d53f6e8
+  - id: usernamehw.errorlens
+    uuid: 9d8c32ab-354c-4daf-a9bf-20b633734435
+  - id: vadimcn.vscode-lldb
+    uuid: bee31e34-a44b-4a76-9ec2-e9fd1439a0f6
+  - id: weixu.wx-vsce-makefile
+    uuid: 01a13dce-ded1-75f7-be98-a8aaf2fd6491
+  - id: zokugun.cron-tasks
+    uuid: b7bbbbd5-7a39-4312-87aa-ef6a41de67fb
